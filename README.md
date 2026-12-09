@@ -17,7 +17,8 @@ ________________________________________<br>
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________
 # Network Topology Diagram
-<img width="1087" height="831" alt="image" src="https://github.com/user-attachments/assets/28c3e571-1d13-44b9-baf3-ae88155f2af2" />
+<img width="1345" height="805" alt="image" src="https://github.com/user-attachments/assets/4fa36b1c-c5d8-4b0a-a5a4-0a338fffeec5" />
+
 
 ________________________________________
 # Addressing Table
@@ -114,10 +115,13 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2<br>
-<img width="1918" height="1079" alt="733346539-7c052276-5386-4ec6-a726-ed1d5fc60ef6" src="https://github.com/user-attachments/assets/1ce43772-fe27-4693-b889-6a9a75e39553" />
+<img width="970" height="918" alt="image" src="https://github.com/user-attachments/assets/f9c6bbea-2da7-4e80-befb-f787e4100ab1" />
+
+<img width="1085" height="1052" alt="image" src="https://github.com/user-attachments/assets/a36bd85b-3010-4354-982d-5078fffa99c8" />
 
 •	Successful pings PC ↔ PC<br>
-<img width="570" height="745" alt="731493386-29c7f504-4c8b-4f19-af52-f9d56c7ffbd1" src="https://github.com/user-attachments/assets/ae633afe-c9a9-4617-bc0d-a456428da064" />
+<img width="1073" height="1078" alt="image" src="https://github.com/user-attachments/assets/30a2b64d-578c-4e4e-b8a5-3a9a0e9d6952" />
+
 
 ________________________________________<br>
 # Result
